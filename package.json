@@ -1,12 +1,12 @@
 {
   "name": "jquery3-api",
-  "version": "3.7.1",
+  "version": "3.8.0",
   "description": "jQuery 3 Jenkins Plugin",
   "directories": {
     "doc": "doc"
   },
   "dependencies": {
-    "jquery": "3.7.1"
+    "jquery": "3.8.0"
   },
   "devDependencies": {
     "remark-cli": "12.0.1",
